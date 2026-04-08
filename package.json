@@ -1,0 +1,45 @@
+{
+  "name": "field-notes-ember",
+  "displayName": "Field Notes: Ember",
+  "description": "A refined dark VS Code theme with muted charcoal surfaces, warm ember highlights, and balanced contrast for web development workflows.",
+  "version": "0.0.1",
+  "publisher": "matthewboyles",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "web development",
+    "php",
+    "javascript",
+    "css",
+    "html",
+    "laravel"
+  ],
+  "galleryBanner": {
+    "color": "#1a1c1e",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Field Notes: Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/field-notes-ember-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/embeeML/field-notes-ember.git"
+  },
+  "bugs": {
+    "url": "https://github.com/embeeML/field-notes-ember/issues"
+  },
+  "homepage": "https://github.com/embeeML/field-notes-ember#readme"
+}
